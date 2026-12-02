@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   Mamai Universal Services — Brand Design Tokens
+   Swap these CSS variables to update the entire site's brand palette easily.
+   ========================================================================== */
+:root {
+  --brand-primary: #0F172A;        /* Deep Navy: Headers, primary surfaces, authority */
+  --brand-primary-light: #1E293B;  /* Elevated Navy: Dark section cards */
+  --brand-slate: #334155;          /* Corporate Slate: Secondary text & structural UI */
+  --brand-accent: #D97706;         /* Warm Gold / Amber: Brand highlights */
+  --brand-accent-strong: #B45309;  /* High-contrast Amber: White-text button fills */
+  --brand-canvas: #F8FAFC;         /* Crisp Off-White: 60% dominant page canvas */
+  --brand-surface: #FFFFFF;        /* Pure White: 30% elevated content surfaces */
+  --brand-surface-subtle: #F1F5F9; /* Muted Cool Grey: Alternate section bands */
+  --brand-border: #E2E8F0;         /* Hairline Border */
+  --brand-text-main: #0F172A;      /* Primary Body Ink */
+  --brand-text-muted: #475569;     /* Secondary Body Ink */
+  --brand-whatsapp: #15803D;       /* Accessible Forest Green for WhatsApp CTAs */
+  --brand-whatsapp-hover: #166534; /* WhatsApp hover fill */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--brand-canvas);
+    color: var(--brand-text-main);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Offset anchor targets for sticky top navigation bar */
+section[id],
+article[id] {
+  scroll-margin-top: 5rem;
+}
