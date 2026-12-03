@@ -2,9 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 import { ChevronDown, Menu, X, Phone } from 'lucide-react';
 import {
   COMPANY_INFO,
-  HERO_CONTENT,
   SERVICE_SECTORS,
-  buildWhatsAppUrl,
 } from '../data/companyData';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
@@ -33,7 +31,7 @@ export function Navbar() {
     };
   }, []);
 
-  const whatsappHeaderUrl = buildWhatsAppUrl(HERO_CONTENT.whatsappGreeting);
+  const whatsappHeaderUrl = COMPANY_INFO.whatsappLink;
 
   return (
     <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-[var(--brand-border)]">

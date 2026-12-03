@@ -1,5 +1,5 @@
 import { Phone } from 'lucide-react';
-import { COMPANY_INFO, HERO_CONTENT, buildWhatsAppUrl } from '../data/companyData';
+import { COMPANY_INFO } from '../data/companyData';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
 /**
@@ -8,7 +8,7 @@ import { WhatsAppIcon } from './WhatsAppIcon';
  * - Tablet/Desktop: Crisp non-intrusive floating WhatsApp chat action
  */
 export function FloatingActions() {
-  const whatsappUrl = buildWhatsAppUrl(HERO_CONTENT.whatsappGreeting);
+  const whatsappUrl = COMPANY_INFO.whatsappLink;
 
   return (
     <div
@@ -18,7 +18,7 @@ export function FloatingActions() {
       {/* Quick-call button for mobile visitors */}
       <a
         href={COMPANY_INFO.phoneHref}
-        aria-label="Call Mamai Universal Services"
+        aria-label="Call Memai Universal Service"
         className="md:hidden inline-flex items-center justify-center gap-1.5 h-11 px-4 rounded-full bg-[var(--brand-primary)] text-white text-xs font-semibold shadow-lg border border-slate-700 hover:bg-[var(--brand-slate)] transition-colors whitespace-nowrap"
       >
         <Phone className="w-4 h-4 text-amber-400 shrink-0" aria-hidden="true" />
@@ -30,7 +30,7 @@ export function FloatingActions() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Chat with Mamai Universal Services on WhatsApp"
+        aria-label="Chat with Memai Universal Service on WhatsApp"
         className="inline-flex items-center justify-center gap-2 h-11 md:h-12 px-4 md:px-5 rounded-full bg-[var(--brand-whatsapp)] hover:bg-[var(--brand-whatsapp-hover)] text-white text-xs md:text-sm font-semibold shadow-lg transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--brand-primary)]"
       >
         <WhatsAppIcon className="w-4 h-4 md:w-5 md:h-5 shrink-0" />

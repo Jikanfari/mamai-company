@@ -46,7 +46,7 @@ export function ContactSection() {
 
   function formatEnquiryMessage(data: FormState): string {
     return [
-      `Hello Mamai Universal Services,`,
+      `Hello Memai Universal Service,`,
       ``,
       `New Business Enquiry:`,
       `Name: ${data.name.trim()}`,
@@ -77,9 +77,7 @@ export function ContactSection() {
     setSubmittedSummary({ ...formData });
   }
 
-  const directWhatsAppUrl = buildWhatsAppUrl(
-    'Hello Mamai Universal Services, I would like to speak with your team.'
-  );
+  const directWhatsAppUrl = COMPANY_INFO.whatsappLink;
 
   return (
     <section
@@ -119,7 +117,7 @@ export function ContactSection() {
                     {COMPANY_INFO.phoneDisplay}
                   </p>
                   <p className="text-xs text-[var(--brand-text-muted)] mt-1">
-                    Direct phone line placeholder — ready for client number
+                    Speak directly with our operations &amp; sales desk
                   </p>
                 </div>
               </div>
@@ -261,7 +259,7 @@ export function ContactSection() {
                       setFormData({ ...formData, contact: e.target.value });
                       if (errorMsg) setErrorMsg(null);
                     }}
-                    placeholder="e.g. +000 123 456 7890 or name@company.com"
+                    placeholder="e.g. 07069783826 or name@company.com"
                     className="w-full px-3.5 py-2.5 text-sm text-[var(--brand-primary)] bg-[var(--brand-canvas)] border border-[var(--brand-border)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--brand-accent)] focus:border-transparent"
                   />
                 </div>

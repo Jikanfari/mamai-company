@@ -32,7 +32,7 @@ export function SafeImage({
           <ImageOff className="w-5 h-5 text-amber-500" aria-hidden="true" />
         </div>
         <p className="text-sm font-medium text-white">
-          {fallbackTitle || 'Mamai Universal Services'}
+          {fallbackTitle || 'Memai Universal Service'}
         </p>
         <p className="text-xs text-slate-300 mt-1 max-w-xs">{alt}</p>
       </div>

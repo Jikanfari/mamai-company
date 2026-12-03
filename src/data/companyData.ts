@@ -1,10 +1,8 @@
 /**
  * ============================================================================
- * MAMAI UNIVERSAL SERVICES — CENTRALIZED COMPANY DATA & PLACEHOLDERS
+ * MEMAI UNIVERSAL SERVICE — CENTRALIZED COMPANY DATA & PLACEHOLDERS
  * ============================================================================
- * Update this file to swap in the client's final:
- *  - Business phone & WhatsApp numbers
- *  - Office / Warehouse addresses & business hours
+ * Update this file to swap in additional:
  *  - Team / project photographs & operation slider photos
  *  - Exact building material product lists & textile inventory items
  *  - Social media profile URLs
@@ -56,29 +54,30 @@ export interface ServiceSector {
 }
 
 /**
- * 1. CORE COMPANY CONTACT & BRAND PLACEHOLDERS
- * Replace phoneHref, phoneDisplay, whatsappNumber, email, and address with final client details.
+ * 1. CORE COMPANY CONTACT & BRAND INFORMATION
  */
 export const COMPANY_INFO = {
-  name: 'Mamai Universal Services',
-  shortName: 'Mamai Universal',
+  name: 'Memai Universal Service',
+  shortName: 'Memai Universal',
   tagline: 'Your Dependable Partner in Trade, Construction, Building Supplies & Textiles.',
-  /** Replace with actual international phone number for tel: links */
-  phoneDisplay: '+000 123 456 7890',
-  phoneHref: 'tel:+0001234567890',
-  /** Replace with digits only (country code + number, no '+' or spaces) for wa.me links */
-  whatsappNumber: '0001234567890',
-  whatsappDisplay: '+000 123 456 7890',
-  email: 'enquiries@mamaiuniversal.com',
-  address: 'Head Office & Trade Desk — [Client Street Address, Commercial District, City]',
+  /** Direct business phone number */
+  phoneDisplay: '07069783826',
+  phoneHref: 'tel:+2347069783826',
+  /** Official WhatsApp Business direct chat link */
+  whatsappLink: 'https://wa.me/message/6IMR4B7MVWG6D1',
+  /** WhatsApp number formatted for pre-filled enquiry URLs */
+  whatsappNumber: '2349047060972',
+  whatsappDisplay: '09047060972',
+  email: 'info@memaiunis.com',
+  address: '20 Mekeni Street, Zone 6, Wuse',
   hours: 'Monday – Saturday · 8:00 AM – 6:00 PM',
   copyrightYear: 2026,
-  /** Replace '#' with real client profile URLs when ready */
+  /** Replace '#' with real social profile URLs when ready */
   socialLinks: [
-    { name: 'LinkedIn', href: '#contact', ariaLabel: 'Mamai Universal Services on LinkedIn' },
-    { name: 'Instagram', href: '#contact', ariaLabel: 'Mamai Universal Services on Instagram' },
-    { name: 'Facebook', href: '#contact', ariaLabel: 'Mamai Universal Services on Facebook' },
-    { name: 'X', href: '#contact', ariaLabel: 'Mamai Universal Services on X' },
+    { name: 'LinkedIn', href: '#contact', ariaLabel: 'Memai Universal Service on LinkedIn' },
+    { name: 'Instagram', href: '#contact', ariaLabel: 'Memai Universal Service on Instagram' },
+    { name: 'Facebook', href: '#contact', ariaLabel: 'Memai Universal Service on Facebook' },
+    { name: 'X', href: '#contact', ariaLabel: 'Memai Universal Service on X' },
   ],
 };
 
@@ -104,12 +103,12 @@ export const HERO_CONTENT = {
   eyebrow: 'Global Trade · Construction · Supplies · Textiles',
   headline: 'Dependable Multi-Sector Supply, Trade, and Construction Delivery',
   subheadline:
-    'Mamai Universal Services connects commercial buyers, project contractors, and wholesale partners with reliable international import & export, construction execution, quality building materials, and fine textiles.',
+    'Memai Universal Service connects commercial buyers, project contractors, and wholesale partners with reliable international import & export, construction execution, quality building materials, and fine textiles.',
   heroImage: '/src/assets/images/hero_corporate_operations_1796159875654.jpg',
   heroImageAlt:
-    'Modern commercial headquarters and international logistics center representing Mamai Universal Services',
+    'Modern commercial headquarters and international logistics center representing Memai Universal Service',
   whatsappGreeting:
-    'Hello Mamai Universal Services, I would like to discuss a business enquiry.',
+    'Hello Memai Universal Service, I would like to discuss a business enquiry.',
 };
 
 /**
@@ -147,14 +146,14 @@ export const TRUST_PILLARS = [
  */
 export const ABOUT_CONTENT = {
   heading: 'Built on Accountability Across Trade, Construction, and Supply',
-  lead: 'Mamai Universal Services is a multi-sector commercial enterprise structured to deliver dependable goods, construction capability, and textile supply to institutional, commercial, and wholesale clients.',
+  lead: 'Memai Universal Service is a multi-sector commercial enterprise structured to deliver dependable goods, construction capability, and textile supply to institutional, commercial, and wholesale clients.',
   paragraphs: [
     'Operating across four complementary divisions—Import & Export, Building & Construction, Building Materials & Supplies, and Textiles & Clothing—we remove friction from complex procurement and project execution.',
     'Our experienced operations and sourcing teams work directly with manufacturers, freight partners, site engineers, and wholesale buyers. Every engagement is guided by clear specifications, transparent communication, and on-schedule fulfillment.',
   ],
   image: '/src/assets/images/about_corporate_team_1796159875410.jpg',
   imageAlt:
-    'Mamai Universal Services leadership and project specialists reviewing construction blueprints and textile fabric samples',
+    'Memai Universal Service leadership and project specialists reviewing construction blueprints and textile fabric samples',
   imagePlaceholderLabel: 'Company & Leadership Photograph Frame (Client Photo Ready)',
   pillars: [
     { label: 'Core Operating Divisions', value: '4 Sectors' },
@@ -184,7 +183,7 @@ export const SERVICE_SECTORS: ServiceSector[] = [
       'Reliable supplier vetting and pre-shipment inspection oversight',
     ],
     whatsappPrefill:
-      'Hello Mamai Universal Services, I would like to discuss Import and Export sourcing and product enquiries.',
+      'Hello Memai Universal Service, I would like to discuss Import and Export sourcing and product enquiries.',
     slides: [
       {
         id: 'ie-loading',
@@ -226,7 +225,7 @@ export const SERVICE_SECTORS: ServiceSector[] = [
       'General building project support, site coordination, and structural supervision',
     ],
     whatsappPrefill:
-      'Hello Mamai Universal Services, I would like to discuss a Building and Construction contract or project support enquiry.',
+      'Hello Memai Universal Service, I would like to discuss a Building and Construction contract or project support enquiry.',
     slides: [
       {
         id: 'bc-crew',
@@ -268,7 +267,7 @@ export const SERVICE_SECTORS: ServiceSector[] = [
       'Coordinated yard loading and regional delivery support from our supply depots',
     ],
     whatsappPrefill:
-      'Hello Mamai Universal Services, I would like to enquire about Building Materials and Supplies availability.',
+      'Hello Memai Universal Service, I would like to enquire about Building Materials and Supplies availability.',
     slides: [
       {
         id: 'bm-yard',
@@ -303,7 +302,7 @@ export const SERVICE_SECTORS: ServiceSector[] = [
       'Custom fabric sourcing, swatch coordination, and wholesale dispatch services',
     ],
     whatsappPrefill:
-      'Hello Mamai Universal Services, I would like to discuss your Textiles and Clothing division.',
+      'Hello Memai Universal Service, I would like to discuss your Textiles and Clothing division.',
     slides: [
       {
         id: 'tc-workshop',
@@ -332,7 +331,7 @@ export const SERVICE_SECTORS: ServiceSector[] = [
 
 /**
  * 6. MODULAR PLACEHOLDERS FOR BUILDING MATERIALS (SECTOR 03)
- * Client can replace these placeholder categories & warehouse locations with exact stock lists.
+ * Client can replace these placeholder categories with exact stock lists.
  */
 export const MATERIAL_CATEGORIES: MaterialCategory[] = [
   {
@@ -359,13 +358,13 @@ export const MATERIAL_CATEGORIES: MaterialCategory[] = [
 
 export const WAREHOUSE_LOCATIONS: WarehouseLocation[] = [
   {
-    name: 'Main Building Supplies Store (Placeholder)',
-    addressPlaceholder: '[Store Street Address, Commercial Hub, City]',
+    name: 'Head Office & Trade Showroom',
+    addressPlaceholder: '20 Mekeni Street, Zone 6, Wuse',
     hours: 'Mon – Sat · 8:00 AM – 6:00 PM',
   },
   {
-    name: 'Bulk Materials Warehouse & Dispatch Yard (Placeholder)',
-    addressPlaceholder: '[Industrial Zone Plot / Depot Number, City]',
+    name: 'Bulk Materials Warehouse & Dispatch Yard',
+    addressPlaceholder: 'Dispatch coordinated from 20 Mekeni Street, Zone 6, Wuse',
     hours: 'Mon – Sat · 7:30 AM – 5:30 PM',
   },
 ];

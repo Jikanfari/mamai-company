@@ -4,13 +4,12 @@ import {
   HERO_CONTENT,
   SERVICE_SECTORS,
   TRUST_PILLARS,
-  buildWhatsAppUrl,
 } from '../data/companyData';
 import { SafeImage } from './SafeImage';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
 export function HeroSection() {
-  const whatsappUrl = buildWhatsAppUrl(HERO_CONTENT.whatsappGreeting);
+  const whatsappUrl = COMPANY_INFO.whatsappLink;
 
   return (
     <section id="home" className="relative bg-[var(--brand-primary)] text-white overflow-hidden">

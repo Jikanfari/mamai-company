@@ -1,14 +1,13 @@
 import { Phone, ArrowUpRight } from 'lucide-react';
 import {
   ABOUT_CONTENT,
-  HERO_CONTENT,
-  buildWhatsAppUrl,
+  COMPANY_INFO,
 } from '../data/companyData';
 import { SafeImage } from './SafeImage';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
 export function AboutSection() {
-  const whatsappUrl = buildWhatsAppUrl(HERO_CONTENT.whatsappGreeting);
+  const whatsappUrl = COMPANY_INFO.whatsappLink;
 
   return (
     <section
@@ -35,7 +34,7 @@ export function AboutSection() {
           {/* Right Column: Corporate Narrative */}
           <div className="lg:col-span-7 flex flex-col justify-center">
             <p className="text-xs font-semibold tracking-wide text-[var(--brand-accent-strong)] mb-2">
-              About Mamai Universal Services
+              About Memai Universal Service
             </p>
             <h2 className="font-display text-2xl sm:text-4xl font-bold tracking-tight text-[var(--brand-primary)] mb-5">
               {ABOUT_CONTENT.heading}

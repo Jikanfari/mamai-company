@@ -1,14 +1,12 @@
 import { Phone, Mail, MapPin } from 'lucide-react';
 import {
   COMPANY_INFO,
-  HERO_CONTENT,
   SERVICE_SECTORS,
-  buildWhatsAppUrl,
 } from '../data/companyData';
 import { WhatsAppIcon } from './WhatsAppIcon';
 
 export function Footer() {
-  const whatsappUrl = buildWhatsAppUrl(HERO_CONTENT.whatsappGreeting);
+  const whatsappUrl = COMPANY_INFO.whatsappLink;
 
   return (
     <footer className="bg-[var(--brand-primary)] text-slate-300">
